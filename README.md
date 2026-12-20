@@ -101,6 +101,7 @@ Production-grade agents. Multi-step, parallel execution, complex orchestration.
 | 23 | [Competitor Monitor](agents/advanced/competitor-monitor) | Track competitor site changes over time via [Reader](https://reader.dev) | Anthropic + Reader |
 | 24 | [Lead Enrichment](agents/advanced/lead-enrichment) | Extract structured company intel from websites via [Reader](https://reader.dev) | Anthropic + Reader |
 | 25 | [SEO Audit Agent](agents/advanced/seo-audit) | Crawl and analyze a site for SEO issues via [Reader](https://reader.dev) | OpenAI + Reader |
+| [ReMynd](https://remyndai.com) | - | Local photographic memory for your Mac and your AI agents. | - |
 | 26 | [PR Review Agent](agents/advanced/pr-review-agent) | Fetch PR diffs from GitHub, review like a senior engineer | Anthropic |
 | 27 | [Log Analyzer](agents/advanced/log-analyzer) | Find anomalies and root causes in log files | Anthropic |
 | 28 | [Incident Responder](agents/advanced/incident-responder) | Triage alerts, produce incident response plans | OpenAI |
